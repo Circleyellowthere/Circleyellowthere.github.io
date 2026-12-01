@@ -1,1 +1,3 @@
-{{ .TableOfContents }}
+{{ if ne .Params.toc false }}
+  {{ .TableOfContents }}
+{{ end }}

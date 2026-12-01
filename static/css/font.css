@@ -148,3 +148,12 @@ h3 {
 
     transform: translateY(-2px);
 }
+
+
+.notes-divider {
+  text-align: center;
+  color: #e6a0b8;
+  font-size: 18px;
+  margin: 35px 0;
+  letter-spacing: 8px;
+}
