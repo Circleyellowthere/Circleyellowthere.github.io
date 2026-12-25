@@ -28,16 +28,16 @@ if (snowEnabled) {
     const snow = document.createElement("div");
     snow.className = "snowflake";
     // 雪花大小：2-6px
-    const size = Math.random() * 4 + 2;
+    const size = Math.random() * 2 + 2;
     snow.style.width = size + "px";
     snow.style.height = size + "px";
     // 随机水平位置
     snow.style.left = Math.random() * 100 + "vw";
     // 下落速度：8-16秒
-    const duration = Math.random() * 8 + 8;
+    const duration = Math.random() * 6 + 2;
     snow.style.animationDuration = duration + "s";
     // 半透明白色
-    snow.style.opacity = Math.random() * 0.5 + 0.4;
+    snow.style.opacity = Math.random() * 0.4 + 0.2;
     // 轻微模糊
     snow.style.filter = `blur(${Math.random()}px)`;
 
