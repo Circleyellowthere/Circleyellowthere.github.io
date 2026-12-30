@@ -57,6 +57,11 @@
       "card-content",
       "card-cover",
       "card-text",
+      "chat-answer",
+      "chat-divider",
+      "chat-item",
+      "chat-question",
+      "chat-section",
       "collection-card",
       "collection-grid",
       "collection-title",
@@ -93,7 +98,12 @@
       "tags-list",
       "top-link",
       "video-figure",
-      "wrapper"
+      "word-counter",
+      "word-counter-number",
+      "word-counter-text",
+      "word-counter-title",
+      "wrapper",
+      "year-chat"
     ],
     "ids": [
       "1",

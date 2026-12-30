@@ -1,5 +1,7 @@
 baseURL = "https://circleyellowthere.de/" #网站的URL
 
+hasCJKLanguage = true
+
 languageCode = "zh" #网站语言代码
 title = "极品润物" #网站标题 
 theme = "hugo-theme-ladder" #使用的主题名称

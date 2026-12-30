@@ -1,0 +1,95 @@
+
+/* 2026 年度40问 · 手账聊天气泡 */
+
+.year-chat {
+  max-width: 760px;
+  margin: 35px auto;
+  padding: 10px 0;
+}
+
+/* 每组问答 */
+.chat-item {
+  margin: 32px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* 问题：靠左 */
+.chat-question {
+  align-self: flex-start;
+  max-width: 85%;
+  background: #ffe5f0;
+  color: #9d5677;
+  padding: 15px 20px;
+  border-radius: 18px 18px 18px 4px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.8;
+  box-sizing: border-box;
+}
+
+/* 回答：靠右 */
+.chat-answer {
+  align-self: flex-end;
+  max-width: 85%;
+  background: #ffffff;
+  color: #74626a;
+  border: 1px solid #ecd0dd;
+  padding: 18px 22px;
+  border-radius: 18px 18px 4px 18px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.9;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+/* 回答里面的段落 */
+.chat-answer p {
+  margin: 0 0 12px;
+}
+
+.chat-answer p:last-child {
+  margin-bottom: 0;
+}
+
+/* 回答中的照片 */
+.chat-answer img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* 装饰分隔符 */
+.chat-divider {
+  text-align: center;
+  color: #d58eaa;
+  font-size: 15px;
+  margin: 25px 0;
+  letter-spacing: 3px;
+}
+
+/* 每十道题的章节标题 */
+.chat-section {
+  text-align: center;
+  color: #bd7695;
+  font-size: 17px;
+  margin: 55px 0 30px;
+  letter-spacing: 2px;
+}
+
+/* 手机适配 */
+@media (max-width: 600px) {
+  .chat-question,
+  .chat-answer {
+    max-width: 93%;
+    padding: 13px 15px;
+    font-size: 14px;
+  }
+
+  .chat-item {
+    gap: 12px;
+    margin: 25px 0;
+  }
+}

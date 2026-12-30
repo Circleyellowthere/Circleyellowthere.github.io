@@ -49,3 +49,36 @@
     transition: none;
   }
 }
+
+
+/* Homepage total word count */
+.word-counter {
+  text-align: center;
+  margin: 55px auto 35px;
+  padding: 20px;
+}
+
+.word-counter-title {
+  color: #d58eaa;
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-bottom: 6px;
+}
+
+.word-counter-number {
+  color: #d58eaa;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.word-counter-number span {
+  font-size: 14px;
+}
+
+.word-counter-text {
+  color: #b7a3ad;
+  font-size: 14px;
+  margin-top: 6px;
+  letter-spacing: 1px;
+}

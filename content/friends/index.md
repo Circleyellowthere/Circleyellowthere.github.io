@@ -65,4 +65,15 @@ hideMeta: true
     </div>
 </a>
 
+<a class="friend-card" href="https://foxat4.github.io" target="_blank">
+<img class="friend-logo"
+         src="https://foxat4.github.io/favicon.ico?utm_source=chatgpt.com">
+<div class="friend-info">
+        <h3>青群山丘</h3>
+        <div class="friend-url">
+            foxat4.github.io
+        </div>
+    </div>
+</a>
+
 </div>
