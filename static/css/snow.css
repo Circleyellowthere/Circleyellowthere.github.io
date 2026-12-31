@@ -73,21 +73,21 @@
 
 .word-counter-title {
   color: #9c7d80;
-  font-size: 18px;
+  font-size: 14px;
   letter-spacing: 2px;
   text-align: center;
 }
 
 .word-counter-number {
   color: #d58eaa;
-  font-size: 32px;
+  font-size: 16px;
   font-weight: 500;
   line-height: 1.4;
   text-align: center;
 }
 
 .word-counter-number span {
-  font-size: 15px;
+  font-size: 14px;
 }
 
 .word-counter-text {
