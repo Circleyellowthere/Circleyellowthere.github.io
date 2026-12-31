@@ -51,34 +51,48 @@
 }
 
 
-/* Homepage total word count */
+
+/* 首页字数统计：居中布局 */
 .word-counter {
-  text-align: center;
-  margin: 55px auto 35px;
+  width: 100%;
+  max-width: 500px;
+  margin: 45px auto 35px;
   padding: 20px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  text-align: center;
+  position: relative;
+  z-index: 1;
 }
 
 .word-counter-title {
-  color: #d58eaa;
-  font-size: 14px;
-  letter-spacing: 3px;
-  margin-bottom: 6px;
+  color: #9c7d80;
+  font-size: 18px;
+  letter-spacing: 2px;
+  text-align: center;
 }
 
 .word-counter-number {
   color: #d58eaa;
-  font-size: 18px;
+  font-size: 32px;
   font-weight: 500;
-  letter-spacing: 2px;
+  line-height: 1.4;
+  text-align: center;
 }
 
 .word-counter-number span {
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .word-counter-text {
-  color: #b7a3ad;
-  font-size: 14px;
-  margin-top: 6px;
-  letter-spacing: 1px;
+  color: #a68c93;
+  font-size: 15px;
+  text-align: center;
 }
+
