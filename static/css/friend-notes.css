@@ -1,0 +1,105 @@
+
+
+/* 友链容器 */
+.friend-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+/* 每条半透明便签 */
+.friend-notes a.friend-note {
+  display: flex !important;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 20px;
+  margin: 0 !important;
+
+  border: 0 !important;
+  border-radius: 4px;
+  box-shadow: none !important;
+  transform: none !important;
+
+  text-decoration: none !important;
+  color: #765b68 !important;
+  transition: background-color 0.2s ease;
+}
+
+/* 三色循环：白色 */
+.friend-notes a.friend-note:nth-child(3n+1) {
+  background: rgba(255,255,255,0.65) !important;
+}
+
+/* 三色循环：浅粉 */
+.friend-notes a.friend-note:nth-child(3n+2) {
+  background: rgba(255, 230, 240, 0.55) !important;
+}
+
+/* 三色循环：亮粉 */
+.friend-notes a.friend-note:nth-child(3n) {
+  background: rgba(255, 182, 214, 0.35) !important;
+}
+
+/* 去掉主题可能附带的伪元素 */
+.friend-notes a.friend-note::before,
+.friend-notes a.friend-note::after {
+  content: none !important;
+}
+
+/* 名字 */
+.friend-notes .note-name {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+  color: #765b68 !important;
+  text-decoration: none !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* 网址 */
+.friend-notes .note-url {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #947785 !important;
+  text-decoration: none !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  overflow-wrap: anywhere;
+}
+
+/* 鼠标经过只改变一点透明感 */
+.friend-notes a.friend-note:hover {
+  transform: none !important;
+  box-shadow: none !important;
+  filter: brightness(1.04);
+}
+
+/* 手机适配 */
+@media (max-width: 600px) {
+  .friend-notes {
+    gap: 10px;
+  }
+
+  .friend-notes a.friend-note {
+    padding: 12px 15px;
+  }
+
+  .friend-notes .note-name {
+    font-size: 15px;
+  }
+
+  .friend-notes .note-url {
+    font-size: 12px;
+  }
+}
